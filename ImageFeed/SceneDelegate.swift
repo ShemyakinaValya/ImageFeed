@@ -1,9 +1,3 @@
-//
-//  SceneDelegate.swift
-//  ImageFeed
-//
-//  Created by Валя Шемякина on 30.06.2026.
-//
 
 import UIKit
 
