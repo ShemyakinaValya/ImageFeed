@@ -36,6 +36,9 @@
                                                         <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
                                                     </userDefinedRuntimeAttributes>
                                                 </imageView>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Rectangle 168" translatesAutoresizingMaskIntoConstraints="NO" id="QrB-UT-LDs">
+                                                    <rect key="frame" x="16" y="166" width="382" height="30"/>
+                                                </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="8 марта 2026" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cAZ-bb-Vjz" userLabel="DateLabel">
                                                     <rect key="frame" x="31" y="164" width="86" height="16"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="13"/>
@@ -57,14 +60,19 @@
                                                 <constraint firstItem="Lcv-Wm-8ZS" firstAttribute="top" secondItem="hcz-8C-BNi" secondAttribute="top" id="6iN-h3-Siu"/>
                                                 <constraint firstAttribute="trailing" secondItem="hcz-8C-BNi" secondAttribute="trailing" constant="16" id="9N0-72-ZPO"/>
                                                 <constraint firstItem="hcz-8C-BNi" firstAttribute="leading" secondItem="1L9-zU-IqH" secondAttribute="leading" constant="16" id="TuZ-i6-qRN"/>
+                                                <constraint firstItem="QrB-UT-LDs" firstAttribute="trailing" secondItem="hcz-8C-BNi" secondAttribute="trailing" id="Xlx-eP-J5w"/>
                                                 <constraint firstAttribute="bottom" secondItem="hcz-8C-BNi" secondAttribute="bottom" constant="4" id="YjW-ms-Jht"/>
                                                 <constraint firstItem="hcz-8C-BNi" firstAttribute="trailing" secondItem="Lcv-Wm-8ZS" secondAttribute="trailing" id="do1-Lf-EFB"/>
                                                 <constraint firstItem="hcz-8C-BNi" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="cAZ-bb-Vjz" secondAttribute="trailing" constant="8" id="oZc-H4-mbp"/>
                                                 <constraint firstItem="hcz-8C-BNi" firstAttribute="bottom" secondItem="cAZ-bb-Vjz" secondAttribute="bottom" constant="8" id="op9-Rm-dQG"/>
                                                 <constraint firstItem="cAZ-bb-Vjz" firstAttribute="leading" secondItem="hcz-8C-BNi" secondAttribute="leading" constant="8" id="rKZ-hR-OGH"/>
+                                                <constraint firstItem="QrB-UT-LDs" firstAttribute="leading" secondItem="hcz-8C-BNi" secondAttribute="leading" id="sqT-gI-kMS"/>
                                             </constraints>
                                         </tableViewCellContentView>
                                         <color key="backgroundColor" name="YP Black"/>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="QrB-UT-LDs" secondAttribute="bottom" constant="4" id="p1s-33-MoG"/>
+                                        </constraints>
                                         <connections>
                                             <outlet property="cellImage" destination="hcz-8C-BNi" id="tII-vr-tSJ"/>
                                             <outlet property="dataLabel" destination="cAZ-bb-Vjz" id="Qsj-EB-Ogx"/>
@@ -98,6 +106,7 @@
     </scenes>
     <resources>
         <image name="0" width="1600" height="1059"/>
+        <image name="Rectangle 168" width="343" height="30"/>
         <image name="likeButtonOn" width="44" height="44"/>
         <namedColor name="YP Black">
             <color red="0.10196078431372549" green="0.10588235294117647" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
